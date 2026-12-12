@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": { "contentSize": "720px", "wideSize": "1120px" },
+    "color": {
+      "palette": [
+        { "slug": "paper", "color": "#f7f5f0", "name": "Paper" },
+        { "slug": "ink", "color": "#182121", "name": "Ink" },
+        { "slug": "accent", "color": "#a54229", "name": "Terracotta" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "system",
+          "name": "System Sans",
+          "fontFamily": "system-ui, sans-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|paper",
+      "text": "var:preset|color|ink"
+    },
+    "spacing": {
+      "blockGap": "1.5rem",
+      "padding": { "left": "clamp(1rem, 4vw, 4rem)", "right": "clamp(1rem, 4vw, 4rem)" }
+    },
+    "typography": { "fontFamily": "var:preset|font-family|system", "lineHeight": "1.55" },
+    "elements": {
+      "link": { "color": { "text": "var:preset|color|accent" } },
+      "button": {
+        "color": { "background": "var:preset|color|accent", "text": "var:preset|color|paper" },
+        "border": { "radius": "4px" }
+      }
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Header", "area": "header" },
+    { "name": "footer", "title": "Footer", "area": "footer" }
+  ]
+}
